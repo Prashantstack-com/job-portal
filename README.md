@@ -1,7 +1,5 @@
 # Hirrd - Job Portal (Practice Project)
 
-![Project Banner](public/hirex.jpg)  
-
 
 This is my personal **practice / learning project** — a full-stack **Job Portal** application I'm building while following the excellent tutorial by **RoadsideCoder** (Piyush Agarwal).
 
