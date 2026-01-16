@@ -1,0 +1,62 @@
+/* .grid-background{
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left:0;
+  width: 100%;
+  height:100%;
+  background: linear-gradient(135deg, #75819e 0%, #808792 50%, #334155 100%);
+  background-attachment: fixed;
+  color: rgb(209, 190, 190);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: -1;
+
+}
+
+.grid-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  The grid lines: 
+    - 40px is the size of the squares
+    - rgba color defines the line color/opacity
+  */
+  /* background-image: linear-gradient(
+      to right,
+      rgba(118, 193, 199, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(233, 177, 177, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+} */
+
+.grid-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.1) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.grid-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, transparent, rgba(0, 0, 0, 0.9));
+}
